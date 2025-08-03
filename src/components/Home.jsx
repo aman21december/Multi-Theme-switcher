@@ -2,7 +2,6 @@ import React from "react";
 import ProductItem from "./ProductItem";
 import useProducts from "../hooks/useProducts";
 import { useDispatch, useSelector } from "react-redux";
-import store from "../utils/store";
 import { toggleMenu } from "../utils/appSlice";
 
 const Home = () => {
