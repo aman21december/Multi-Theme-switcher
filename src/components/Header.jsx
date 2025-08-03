@@ -21,7 +21,7 @@ const Header = () => {
       setTheme(storedTheme);
       dispatch(selectTheme(storedTheme));
     }
-  },[])
+  },[dispatch,theme])
 
   return (
     <div className=" md:flex justify-between">
